@@ -1,0 +1,36 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+.container {
+  padding: 30px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.notification {
+  border-bottom: 1px solid #ddd;
+  padding: 15px 0;
+}
+
+.notification h3 {
+  margin: 0;
+  color: #1976d2;
+}
+
+.notification p {
+  margin: 8px 0;
+}
